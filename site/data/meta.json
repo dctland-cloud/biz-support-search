@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T10:56:04+09:00",
-  "total": 1185,
+  "generated_at": "2026-12-08T15:46:24+09:00",
+  "total": 1196,
   "sources": {
     "bizinfo": {
       "ok": true,
-      "count": 1123,
+      "count": 1136,
       "error": null
     },
     "kstartup": {
@@ -13,9 +13,9 @@
       "error": "kstartup: 웹 방화벽 차단 응답(HTML) — 공공데이터포털 serviceKey 경로 필요"
     },
     "wbiz": {
-      "ok": false,
-      "count": 6,
-      "error": "HTTPSConnectionPool(host='wbiz.or.kr', port=443): Read timed out. (read timeout=15)"
+      "ok": true,
+      "count": 2,
+      "error": null
     }
   }
 }
