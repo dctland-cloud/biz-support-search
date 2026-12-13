@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12T19:34:23+09:00",
-  "total": 1125,
+  "generated_at": "2026-12-13T17:40:34+09:00",
+  "total": 1124,
   "sources": {
     "bizinfo": {
-      "ok": true,
-      "count": 1067,
-      "error": null
+      "ok": false,
+      "count": 1064,
+      "error": "HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=***&dataType=json&searchCnt=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x72a297a9b770>, 'Connection to www.bizinfo.go.kr timed out. (connect timeout=15)'))"
     },
     "kstartup": {
       "ok": false,
-      "count": 65,
+      "count": 63,
       "error": "kstartup: 웹 방화벽 차단 응답(HTML) — 공공데이터포털 serviceKey 경로 필요"
     },
     "wbiz": {
