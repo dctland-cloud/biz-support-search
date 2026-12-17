@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T18:13:28+09:00",
-  "total": 1146,
+  "generated_at": "2026-12-17T10:26:09+09:00",
+  "total": 1126,
   "sources": {
     "bizinfo": {
       "ok": true,
-      "count": 1090,
+      "count": 1070,
       "error": null
     },
     "kstartup": {
       "ok": false,
-      "count": 63,
+      "count": 61,
       "error": "kstartup: 웹 방화벽 차단 응답(HTML) — 공공데이터포털 serviceKey 경로 필요"
     },
     "wbiz": {
