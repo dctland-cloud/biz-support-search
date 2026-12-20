@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T08:05:48+09:00",
-  "total": 1099,
+  "generated_at": "2026-12-21T08:37:29+09:00",
+  "total": 1097,
   "sources": {
     "bizinfo": {
       "ok": true,
-      "count": 1043,
+      "count": 1041,
       "error": null
     },
     "kstartup": {
